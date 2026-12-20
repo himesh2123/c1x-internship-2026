@@ -1,0 +1,44 @@
+[
+  {
+    "request_id": "req_101",
+    "bidder": "AlphaDSP",
+    "bid_cpm": 3.4,
+    "latency_ms": 42,
+    "status": 200
+  },
+  {
+    "request_id": "req_102",
+    "bidder": "BetaAds",
+    "bid_cpm": 2.85,
+    "latency_ms": 118,
+    "status": 200
+  },
+  {
+    "request_id": "req_103",
+    "bidder": "GammaRTB",
+    "bid_cpm": 0.0,
+    "latency_ms": 35,
+    "status": 204
+  },
+  {
+    "request_id": "req_104",
+    "bidder": "AlphaDSP",
+    "bid_cpm": 4.1,
+    "latency_ms": 55,
+    "status": 200
+  },
+  {
+    "request_id": "req_105",
+    "bidder": "DeltaBid",
+    "bid_cpm": 0.0,
+    "latency_ms": 210,
+    "status": 500
+  },
+  {
+    "request_id": "req_106",
+    "bidder": "DeltaBid",
+    "bid_cpm": 4.0,
+    "latency_ms": 100,
+    "status": 200
+  }
+]
